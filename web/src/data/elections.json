@@ -1,0 +1,772 @@
+{
+  "_comment": "선거 결과. 수치는 중앙선거관리위원회 공표치(위키백과 각 선거 문서의 결과표로 교차 확인). 의석 = 지역구 + 비례(전국구).",
+  "presidential": [
+    {
+      "n": 13,
+      "date": "1987-12-16",
+      "turnout": 89.2,
+      "src": "w:대한민국 제13대 대통령 선거",
+      "candidates": [
+        {
+          "name": "노태우",
+          "party": "민주정의당",
+          "votes": 8282738,
+          "pct": 36.64
+        },
+        {
+          "name": "김영삼",
+          "party": "통일민주당",
+          "votes": 6337581,
+          "pct": 28.03
+        },
+        {
+          "name": "김대중",
+          "party": "평화민주당",
+          "votes": 6113375,
+          "pct": 27.04
+        },
+        {
+          "name": "김종필",
+          "party": "신민주공화당",
+          "votes": 1823067,
+          "pct": 8.06
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "date": "1992-12-18",
+      "turnout": 81.9,
+      "src": "w:대한민국 제14대 대통령 선거",
+      "candidates": [
+        {
+          "name": "김영삼",
+          "party": "민주자유당",
+          "votes": 9977332,
+          "pct": 41.96
+        },
+        {
+          "name": "김대중",
+          "party": "민주당",
+          "votes": 8041284,
+          "pct": 33.82
+        },
+        {
+          "name": "정주영",
+          "party": "통일국민당",
+          "votes": 3880067,
+          "pct": 16.31
+        },
+        {
+          "name": "박찬종",
+          "party": "신정치개혁당",
+          "votes": 1516047,
+          "pct": 6.37
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "date": "1997-12-18",
+      "turnout": 80.7,
+      "src": "w:대한민국 제15대 대통령 선거",
+      "candidates": [
+        {
+          "name": "김대중",
+          "party": "새정치국민회의",
+          "votes": 10326275,
+          "pct": 40.27
+        },
+        {
+          "name": "이회창",
+          "party": "한나라당",
+          "votes": 9935718,
+          "pct": 38.74
+        },
+        {
+          "name": "이인제",
+          "party": "국민신당",
+          "votes": 4925591,
+          "pct": 19.2
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "date": "2002-12-19",
+      "turnout": 70.8,
+      "src": "w:대한민국 제16대 대통령 선거",
+      "candidates": [
+        {
+          "name": "노무현",
+          "party": "새천년민주당",
+          "votes": 12014277,
+          "pct": 48.91
+        },
+        {
+          "name": "이회창",
+          "party": "한나라당",
+          "votes": 11443297,
+          "pct": 46.58
+        },
+        {
+          "name": "권영길",
+          "party": "민주노동당",
+          "votes": 957148,
+          "pct": 3.89
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "date": "2007-12-19",
+      "turnout": 63.0,
+      "src": "w:대한민국 제17대 대통령 선거",
+      "candidates": [
+        {
+          "name": "이명박",
+          "party": "한나라당",
+          "votes": 11492389,
+          "pct": 48.67
+        },
+        {
+          "name": "정동영",
+          "party": "대통합민주신당",
+          "votes": 6174681,
+          "pct": 26.14
+        },
+        {
+          "name": "이회창",
+          "party": "무소속",
+          "votes": 3559963,
+          "pct": 15.07
+        },
+        {
+          "name": "문국현",
+          "party": "창조한국당",
+          "votes": 1375498,
+          "pct": 5.82
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "date": "2012-12-19",
+      "turnout": 75.8,
+      "src": "w:대한민국 제18대 대통령 선거",
+      "candidates": [
+        {
+          "name": "박근혜",
+          "party": "새누리당",
+          "votes": 15773128,
+          "pct": 51.55
+        },
+        {
+          "name": "문재인",
+          "party": "민주통합당",
+          "votes": 14692632,
+          "pct": 48.02
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "date": "2017-05-09",
+      "turnout": 77.2,
+      "src": "w:대한민국 제19대 대통령 선거",
+      "note": "대통령 파면에 따른 보궐선거",
+      "candidates": [
+        {
+          "name": "문재인",
+          "party": "더불어민주당",
+          "votes": 13423800,
+          "pct": 41.08
+        },
+        {
+          "name": "홍준표",
+          "party": "자유한국당",
+          "votes": 7852849,
+          "pct": 24.03
+        },
+        {
+          "name": "안철수",
+          "party": "국민의당",
+          "votes": 6998342,
+          "pct": 21.41
+        },
+        {
+          "name": "유승민",
+          "party": "바른정당",
+          "votes": 2208771,
+          "pct": 6.76
+        },
+        {
+          "name": "심상정",
+          "party": "정의당",
+          "votes": 2017458,
+          "pct": 6.17
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "date": "2022-03-09",
+      "turnout": 77.1,
+      "src": "w:대한민국 제20대 대통령 선거",
+      "candidates": [
+        {
+          "name": "윤석열",
+          "party": "국민의힘",
+          "votes": 16394815,
+          "pct": 48.56
+        },
+        {
+          "name": "이재명",
+          "party": "더불어민주당",
+          "votes": 16147738,
+          "pct": 47.83
+        },
+        {
+          "name": "심상정",
+          "party": "정의당",
+          "votes": 803358,
+          "pct": 2.37
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "date": "2025-06-03",
+      "turnout": 79.4,
+      "src": "w:대한민국 제21대 대통령 선거",
+      "note": "대통령 파면에 따른 선거",
+      "candidates": [
+        {
+          "name": "이재명",
+          "party": "더불어민주당",
+          "votes": 17287513,
+          "pct": 49.42
+        },
+        {
+          "name": "김문수",
+          "party": "국민의힘",
+          "votes": 14395639,
+          "pct": 41.15
+        },
+        {
+          "name": "이준석",
+          "party": "개혁신당",
+          "votes": 2917523,
+          "pct": 8.34
+        },
+        {
+          "name": "권영국",
+          "party": "민주노동당",
+          "votes": 344150,
+          "pct": 0.98
+        }
+      ]
+    }
+  ],
+  "general": [
+    {
+      "n": 13,
+      "date": "1988-04-26",
+      "total": 299,
+      "turnout": 75.8,
+      "ruling": [
+        "민주정의당"
+      ],
+      "src": "w:대한민국 제13대 국회의원 선거",
+      "seats": [
+        {
+          "party": "민주정의당",
+          "seats": 125,
+          "district": 87,
+          "pr": 38
+        },
+        {
+          "party": "평화민주당",
+          "seats": 70,
+          "district": 54,
+          "pr": 16
+        },
+        {
+          "party": "통일민주당",
+          "seats": 59,
+          "district": 46,
+          "pr": 13
+        },
+        {
+          "party": "신민주공화당",
+          "seats": 35,
+          "district": 27,
+          "pr": 8
+        },
+        {
+          "party": "한겨레민주당",
+          "seats": 1,
+          "district": 1,
+          "pr": 0
+        },
+        {
+          "party": "무소속",
+          "seats": 9,
+          "district": 9,
+          "pr": 0
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "date": "1992-03-24",
+      "total": 299,
+      "turnout": 71.9,
+      "ruling": [
+        "민주자유당"
+      ],
+      "src": "w:대한민국 제14대 국회의원 선거",
+      "seats": [
+        {
+          "party": "민주자유당",
+          "seats": 149,
+          "district": 116,
+          "pr": 33
+        },
+        {
+          "party": "민주당",
+          "seats": 97,
+          "district": 75,
+          "pr": 22
+        },
+        {
+          "party": "통일국민당",
+          "seats": 31,
+          "district": 24,
+          "pr": 7
+        },
+        {
+          "party": "신정치개혁당",
+          "seats": 1,
+          "district": 1,
+          "pr": 0
+        },
+        {
+          "party": "무소속",
+          "seats": 21,
+          "district": 21,
+          "pr": 0
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "date": "1996-04-11",
+      "total": 299,
+      "turnout": 63.9,
+      "ruling": [
+        "신한국당"
+      ],
+      "src": "w:대한민국 제15대 국회의원 선거",
+      "seats": [
+        {
+          "party": "신한국당",
+          "seats": 139,
+          "district": 121,
+          "pr": 18
+        },
+        {
+          "party": "새정치국민회의",
+          "seats": 79,
+          "district": 66,
+          "pr": 13
+        },
+        {
+          "party": "자유민주연합",
+          "seats": 50,
+          "district": 41,
+          "pr": 9
+        },
+        {
+          "party": "통합민주당(1996)",
+          "seats": 15,
+          "district": 9,
+          "pr": 6
+        },
+        {
+          "party": "무소속",
+          "seats": 16,
+          "district": 16,
+          "pr": 0
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "date": "2000-04-13",
+      "total": 273,
+      "turnout": 57.2,
+      "ruling": [
+        "새천년민주당"
+      ],
+      "src": "w:대한민국 제16대 국회의원 선거",
+      "seats": [
+        {
+          "party": "한나라당",
+          "seats": 133,
+          "district": 112,
+          "pr": 21
+        },
+        {
+          "party": "새천년민주당",
+          "seats": 115,
+          "district": 96,
+          "pr": 19
+        },
+        {
+          "party": "자유민주연합",
+          "seats": 17,
+          "district": 12,
+          "pr": 5
+        },
+        {
+          "party": "민주국민당",
+          "seats": 2,
+          "district": 1,
+          "pr": 1
+        },
+        {
+          "party": "희망의한국신당",
+          "seats": 1,
+          "district": 1,
+          "pr": 0
+        },
+        {
+          "party": "무소속",
+          "seats": 5,
+          "district": 5,
+          "pr": 0
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "date": "2004-04-15",
+      "total": 299,
+      "turnout": 60.6,
+      "ruling": [
+        "열린우리당"
+      ],
+      "rulingNote": "대통령은 총선 이후 열린우리당에 입당했다(선거 당시 탄핵소추로 직무정지 중).",
+      "src": "w:대한민국 제17대 국회의원 선거",
+      "seats": [
+        {
+          "party": "열린우리당",
+          "seats": 152,
+          "district": 129,
+          "pr": 23
+        },
+        {
+          "party": "한나라당",
+          "seats": 121,
+          "district": 100,
+          "pr": 21
+        },
+        {
+          "party": "민주노동당",
+          "seats": 10,
+          "district": 2,
+          "pr": 8
+        },
+        {
+          "party": "새천년민주당(2004)",
+          "seats": 9,
+          "district": 5,
+          "pr": 4
+        },
+        {
+          "party": "자유민주연합",
+          "seats": 4,
+          "district": 4,
+          "pr": 0
+        },
+        {
+          "party": "국민통합21",
+          "seats": 1,
+          "district": 1,
+          "pr": 0
+        },
+        {
+          "party": "무소속",
+          "seats": 2,
+          "district": 2,
+          "pr": 0
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "date": "2008-04-09",
+      "total": 299,
+      "turnout": 46.1,
+      "ruling": [
+        "한나라당"
+      ],
+      "src": "w:대한민국 제18대 국회의원 선거",
+      "seats": [
+        {
+          "party": "한나라당",
+          "seats": 153,
+          "district": 131,
+          "pr": 22
+        },
+        {
+          "party": "통합민주당",
+          "seats": 81,
+          "district": 66,
+          "pr": 15
+        },
+        {
+          "party": "자유선진당",
+          "seats": 18,
+          "district": 14,
+          "pr": 4
+        },
+        {
+          "party": "친박연대",
+          "seats": 14,
+          "district": 6,
+          "pr": 8
+        },
+        {
+          "party": "민주노동당",
+          "seats": 5,
+          "district": 2,
+          "pr": 3
+        },
+        {
+          "party": "창조한국당",
+          "seats": 3,
+          "district": 1,
+          "pr": 2
+        },
+        {
+          "party": "무소속",
+          "seats": 25,
+          "district": 25,
+          "pr": 0
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "date": "2012-04-11",
+      "total": 300,
+      "turnout": 54.2,
+      "ruling": [
+        "새누리당"
+      ],
+      "src": "w:대한민국 제19대 국회의원 선거",
+      "seats": [
+        {
+          "party": "새누리당",
+          "seats": 152,
+          "district": 127,
+          "pr": 25
+        },
+        {
+          "party": "민주통합당",
+          "seats": 127,
+          "district": 106,
+          "pr": 21
+        },
+        {
+          "party": "통합진보당",
+          "seats": 13,
+          "district": 7,
+          "pr": 6
+        },
+        {
+          "party": "자유선진당",
+          "seats": 5,
+          "district": 3,
+          "pr": 2
+        },
+        {
+          "party": "무소속",
+          "seats": 3,
+          "district": 3,
+          "pr": 0
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "date": "2016-04-13",
+      "total": 300,
+      "turnout": 58.0,
+      "ruling": [
+        "새누리당"
+      ],
+      "src": "w:대한민국 제20대 국회의원 선거",
+      "seats": [
+        {
+          "party": "더불어민주당",
+          "seats": 123,
+          "district": 110,
+          "pr": 13
+        },
+        {
+          "party": "새누리당",
+          "seats": 122,
+          "district": 105,
+          "pr": 17
+        },
+        {
+          "party": "국민의당",
+          "seats": 38,
+          "district": 25,
+          "pr": 13
+        },
+        {
+          "party": "정의당",
+          "seats": 6,
+          "district": 2,
+          "pr": 4
+        },
+        {
+          "party": "무소속",
+          "seats": 11,
+          "district": 11,
+          "pr": 0
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "date": "2020-04-15",
+      "total": 300,
+      "turnout": 66.2,
+      "ruling": [
+        "더불어민주당",
+        "더불어시민당"
+      ],
+      "src": "w:대한민국 제21대 국회의원 선거",
+      "seats": [
+        {
+          "party": "더불어민주당",
+          "seats": 163,
+          "district": 163,
+          "pr": 0
+        },
+        {
+          "party": "더불어시민당",
+          "seats": 17,
+          "district": 0,
+          "pr": 17,
+          "satelliteOf": "더불어민주당"
+        },
+        {
+          "party": "미래통합당",
+          "seats": 84,
+          "district": 84,
+          "pr": 0
+        },
+        {
+          "party": "미래한국당",
+          "seats": 19,
+          "district": 0,
+          "pr": 19,
+          "satelliteOf": "미래통합당"
+        },
+        {
+          "party": "정의당",
+          "seats": 6,
+          "district": 1,
+          "pr": 5
+        },
+        {
+          "party": "국민의당(2020)",
+          "seats": 3,
+          "district": 0,
+          "pr": 3
+        },
+        {
+          "party": "열린민주당",
+          "seats": 3,
+          "district": 0,
+          "pr": 3
+        },
+        {
+          "party": "무소속",
+          "seats": 5,
+          "district": 5,
+          "pr": 0
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "date": "2024-04-10",
+      "total": 300,
+      "turnout": 67.0,
+      "ruling": [
+        "국민의힘",
+        "국민의미래"
+      ],
+      "src": "w:대한민국 제22대 국회의원 선거",
+      "seats": [
+        {
+          "party": "더불어민주당",
+          "seats": 161,
+          "district": 161,
+          "pr": 0
+        },
+        {
+          "party": "더불어민주연합",
+          "seats": 14,
+          "district": 0,
+          "pr": 14,
+          "satelliteOf": "더불어민주당"
+        },
+        {
+          "party": "국민의힘",
+          "seats": 90,
+          "district": 90,
+          "pr": 0
+        },
+        {
+          "party": "국민의미래",
+          "seats": 18,
+          "district": 0,
+          "pr": 18,
+          "satelliteOf": "국민의힘"
+        },
+        {
+          "party": "조국혁신당",
+          "seats": 12,
+          "district": 0,
+          "pr": 12
+        },
+        {
+          "party": "개혁신당",
+          "seats": 3,
+          "district": 1,
+          "pr": 2
+        },
+        {
+          "party": "진보당",
+          "seats": 1,
+          "district": 1,
+          "pr": 0
+        },
+        {
+          "party": "새로운미래",
+          "seats": 1,
+          "district": 1,
+          "pr": 0
+        }
+      ]
+    }
+  ]
+}
