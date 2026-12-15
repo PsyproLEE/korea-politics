@@ -94,7 +94,10 @@ export default function About() {
             <tbody>
               {PORTRAIT_LIST.map((x) => (
                 <tr key={x.id}>
-                  <td className="left">{presidentById(x.id)?.name}</td>
+                  <td className="left">
+                    {presidentById(x.id)?.name}
+                    {x.note && <div className="muted" style={{ whiteSpace: 'normal', maxWidth: 260 }}>{x.note}</div>}
+                  </td>
                   <td className="left">{x.author}</td>
                   <td className="left">
                     <a href={x.licenseUrl} target="_blank" rel="noreferrer">

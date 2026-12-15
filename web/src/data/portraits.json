@@ -1,5 +1,5 @@
 {
-  "_comment": "대통령 공식 사진. 위키미디어 공용의 자유 이용 라이선스 파일을 내려받아 4:5로 자르고 줄였다. CC BY-SA 사진의 수정본은 같은 라이선스를 따른다.",
+  "_comment": "대통령 공식 사진. 위키미디어 공용의 자유 이용 라이선스 파일을 내려받아 4:5로 자르고 줄였다. CC BY-SA 사진(노태우)의 수정본은 같은 라이선스를 따른다.",
   "portraits": [
     {
       "id": "roh-taewoo",
@@ -84,12 +84,13 @@
     {
       "id": "lee-jaemyung",
       "file": "portraits/lee-jaemyung.jpg",
-      "author": "대한민국 청와대 (코리아넷 플리커)",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:President_Lee_Jae_Myung_20260306.jpg",
-      "original": "President Lee Jae Myung 20260306.jpg",
-      "modified": "240×300(4:5)으로 자르고 크기 조정"
+      "author": "대한민국 국회",
+      "license": "공공누리 제1유형(출처표시)",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "source": "https://commons.wikimedia.org/wiki/File:Lee_Jae-myung%27s_Portrait_%282024.2%29_%28cropped%29.jpg",
+      "original": "Lee Jae-myung's Portrait (2024.2) (cropped).jpg",
+      "modified": "240×300(4:5)으로 자르고 크기 조정",
+      "note": "2024년 2월 국회의원 시절 공식 프로필 사진. 재임 중 공식 초상 사진은 자유 이용 라이선스 파일을 확인하지 못해 이 사진을 씁니다."
     }
   ]
 }

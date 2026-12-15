@@ -105,7 +105,8 @@ export default function President() {
           <div className="summary">{p.summary}</div>
           {PORTRAITS[p.id] && (
             <a className="photo-credit" href={PORTRAITS[p.id].source} target="_blank" rel="noreferrer">
-              사진: {PORTRAITS[p.id].author} · {PORTRAITS[p.id].license} ↗
+              사진: {PORTRAITS[p.id].author} · {PORTRAITS[p.id].license}
+              {PORTRAITS[p.id].note ? ` · ${PORTRAITS[p.id].note.split('.')[0]}` : ''} ↗
             </a>
           )}
         </div>
