@@ -13,8 +13,7 @@ export default function Portrait({ p, size = 'md' }) {
           src={`${import.meta.env.BASE_URL}${info.file}`}
           alt={`${p.name} 대통령 공식 사진`}
           loading="lazy"
-          width={240}
-          height={300}
+          className={info.unmodified ? 'as-is' : undefined}
           onError={() => setFailed(true)}
         />
       ) : (

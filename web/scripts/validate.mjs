@@ -1,6 +1,7 @@
 // 데이터 무결성 검사 — `npm run validate` (빌드 전에 자동 실행)
 // 숫자를 손으로 옮겨 적는 사이트라서, 합계·날짜·출처가 어긋나면 빌드를 막는다.
 import { readFileSync, existsSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 
 const load = (f) => JSON.parse(readFileSync(new URL(`../src/data/${f}`, import.meta.url), 'utf8'))
 const presidents = load('presidents.json')
@@ -77,7 +78,16 @@ for (const p of presidents.presidents) {
     continue
   }
   for (const k of ['file', 'author', 'license', 'licenseUrl', 'source']) if (!x[k]) fail(`${p.name} 사진: ${k} 없음`)
-  if (!existsSync(new URL(`../public/${x.file}`, import.meta.url))) fail(`${p.name} 사진 파일 없음: public/${x.file}`)
+  const fileUrl = new URL(`../public/${x.file}`, import.meta.url)
+  if (!existsSync(fileUrl)) {
+    fail(`${p.name} 사진 파일 없음: public/${x.file}`)
+    continue
+  }
+  // 변경금지 조건 사진은 원본과 바이트 단위로 같아야 한다
+  if (x.unmodified) {
+    const sha = createHash('sha256').update(readFileSync(fileUrl)).digest('hex')
+    if (sha !== x.sha256) fail(`${p.name} 사진: 변경금지 원본과 다름 (sha256 불일치)`)
+  }
 }
 
 if (errors.length) {
