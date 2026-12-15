@@ -1,4 +1,4 @@
-import { APPROVAL_META, UPDATED, fmtDate } from '../lib/data.js'
+import { APPROVAL_META, UPDATED, fmtDate, PORTRAIT_LIST, presidentById } from '../lib/data.js'
 
 export default function About() {
   return (
@@ -75,6 +75,45 @@ export default function About() {
           <li>노태우 정부 일부 분기는 조사가 없어 빈칸으로 둡니다.</li>
           <li>이명박 대통령의 마지막 분기는 한국갤럽 역대 비교 발표치(24%)를 썼습니다(위키백과 정리표는 23%).</li>
         </ul>
+
+        <h3>대통령 사진</h3>
+        <p>
+          모든 대통령에게 같은 형식의 공식 사진을 씁니다. 위키미디어 공용에 자유 이용 라이선스로 올라온 파일을 내려받아
+          4:5 비율로 자르고 크기를 줄였습니다. CC BY-SA 사진의 수정본은 원본과 같은 라이선스를 따릅니다.
+        </p>
+        <div className="table-wrap">
+          <table className="stat" style={{ fontSize: 13 }}>
+            <thead>
+              <tr>
+                <th className="left">대통령</th>
+                <th className="left">저작자</th>
+                <th className="left">라이선스</th>
+                <th className="left">원본</th>
+              </tr>
+            </thead>
+            <tbody>
+              {PORTRAIT_LIST.map((x) => (
+                <tr key={x.id}>
+                  <td className="left">
+                    {presidentById(x.id)?.name}
+                    {x.note && <div className="muted" style={{ whiteSpace: 'normal', maxWidth: 260 }}>{x.note}</div>}
+                  </td>
+                  <td className="left">{x.author}</td>
+                  <td className="left">
+                    <a href={x.licenseUrl} target="_blank" rel="noreferrer">
+                      {x.license}
+                    </a>
+                  </td>
+                  <td className="left">
+                    <a href={x.source} target="_blank" rel="noreferrer">
+                      위키미디어 공용 ↗
+                    </a>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
 
         <h3>업데이트</h3>
         <p>

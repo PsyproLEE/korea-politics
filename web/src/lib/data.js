@@ -1,6 +1,7 @@
 import presidentsData from '../data/presidents.json'
 import approvalData from '../data/approval.json'
 import electionsData from '../data/elections.json'
+import portraitsData from '../data/portraits.json'
 
 export const UPDATED = '2026-12-15'
 export const CATEGORIES = presidentsData.categories
@@ -9,6 +10,8 @@ export const APPROVAL = approvalData.presidents
 export const APPROVAL_META = approvalData.meta
 export const PRESIDENTIAL = electionsData.presidential
 export const GENERAL = electionsData.general
+export const PORTRAITS = Object.fromEntries(portraitsData.portraits.map((x) => [x.id, x]))
+export const PORTRAIT_LIST = portraitsData.portraits
 
 export const presidentById = (id) => PRESIDENTS.find((p) => p.id === id)
 
