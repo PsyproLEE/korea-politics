@@ -1,0 +1,95 @@
+{
+  "_comment": "대통령 공식 사진. 위키미디어 공용의 자유 이용 라이선스 파일을 내려받아 4:5로 자르고 줄였다. CC BY-SA 사진의 수정본은 같은 라이선스를 따른다.",
+  "portraits": [
+    {
+      "id": "roh-taewoo",
+      "file": "portraits/roh-taewoo.jpg",
+      "author": "코리아넷 / 해외문화홍보원",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Roh_Tae-woo_%28%EB%85%B8%ED%83%9C%EC%9A%B0_%29_Presidential_Potraits.jpg",
+      "original": "Roh Tae-woo (노태우 ) Presidential Potraits.jpg",
+      "modified": "240×300(4:5)으로 자르고 크기 조정"
+    },
+    {
+      "id": "kim-youngsam",
+      "file": "portraits/kim-youngsam.jpg",
+      "author": "대한민국 국가기록원",
+      "license": "공공누리 제1유형(출처표시)",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "source": "https://commons.wikimedia.org/wiki/File:Kim_Young-sam_presidential_portrait.jpg",
+      "original": "Kim Young-sam presidential portrait.jpg",
+      "modified": "240×300(4:5)으로 자르고 크기 조정"
+    },
+    {
+      "id": "kim-daejung",
+      "file": "portraits/kim-daejung.jpg",
+      "author": "대한민국 국가기록원",
+      "license": "공공누리 제1유형(출처표시)",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "source": "https://commons.wikimedia.org/wiki/File:Kim_Dae-jung_presidential_portrait.jpg",
+      "original": "Kim Dae-jung presidential portrait.jpg",
+      "modified": "240×300(4:5)으로 자르고 크기 조정"
+    },
+    {
+      "id": "roh-moohyun",
+      "file": "portraits/roh-moohyun.jpg",
+      "author": "대한민국 국가기록원",
+      "license": "공공누리 제1유형(출처표시)",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "source": "https://commons.wikimedia.org/wiki/File:Roh_Moo-hyun_presidential_portrait.jpg",
+      "original": "Roh Moo-hyun presidential portrait.jpg",
+      "modified": "240×300(4:5)으로 자르고 크기 조정"
+    },
+    {
+      "id": "lee-myungbak",
+      "file": "portraits/lee-myungbak.jpg",
+      "author": "대한민국 국가기록원",
+      "license": "공공누리 제1유형(출처표시)",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "source": "https://commons.wikimedia.org/wiki/File:Lee_Myung-bak_presidential_portrait.jpg",
+      "original": "Lee Myung-bak presidential portrait.jpg",
+      "modified": "240×300(4:5)으로 자르고 크기 조정"
+    },
+    {
+      "id": "park-geunhye",
+      "file": "portraits/park-geunhye.jpg",
+      "author": "대한민국 국가기록원",
+      "license": "공공누리 제1유형(출처표시)",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "source": "https://commons.wikimedia.org/wiki/File:Park_Geun-hye_presidential_portrait.png",
+      "original": "Park Geun-hye presidential portrait.png",
+      "modified": "240×300(4:5)으로 자르고 크기 조정"
+    },
+    {
+      "id": "moon-jaein",
+      "file": "portraits/moon-jaein.jpg",
+      "author": "대한민국 정부",
+      "license": "공공누리 제1유형(출처표시)",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "source": "https://commons.wikimedia.org/wiki/File:President_Moon_Jae_In.jpg",
+      "original": "President Moon Jae In.jpg",
+      "modified": "240×300(4:5)으로 자르고 크기 조정"
+    },
+    {
+      "id": "yoon-sukyeol",
+      "file": "portraits/yoon-sukyeol.jpg",
+      "author": "대한민국 대통령실",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:South_Korea_President_Yoon_Suk_Yeol_portrait_%28crop%29.jpg",
+      "original": "South Korea President Yoon Suk Yeol portrait (crop).jpg",
+      "modified": "240×300(4:5)으로 자르고 크기 조정"
+    },
+    {
+      "id": "lee-jaemyung",
+      "file": "portraits/lee-jaemyung.jpg",
+      "author": "대한민국 청와대 (코리아넷 플리커)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:President_Lee_Jae_Myung_20260306.jpg",
+      "original": "President Lee Jae Myung 20260306.jpg",
+      "modified": "240×300(4:5)으로 자르고 크기 조정"
+    }
+  ]
+}

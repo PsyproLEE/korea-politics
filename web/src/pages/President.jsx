@@ -15,11 +15,13 @@ import {
   quarterOfDate,
   srcUrl,
   rulingPartiesOf,
+  PORTRAITS,
 } from '../lib/data.js'
 import { partyColor, partyLabel } from '../lib/parties.js'
 import ApprovalChart from '../components/ApprovalChart.jsx'
 import EventList from '../components/EventList.jsx'
 import SeatBar from '../components/SeatBar.jsx'
+import Portrait from '../components/Portrait.jsx'
 
 export default function President() {
   const { id } = useParams()
@@ -87,10 +89,7 @@ export default function President() {
         ← 전체 연표
       </Link>
       <div className="p-hero">
-        <div className="pres-order" style={{ '--pc': partyColor(p.party) }}>
-          {p.order}
-          <small>대</small>
-        </div>
+        <Portrait p={p} size="lg" />
         <div>
           <h1>
             {p.name}
@@ -104,6 +103,11 @@ export default function President() {
             {p.party}(당선 당시)
           </div>
           <div className="summary">{p.summary}</div>
+          {PORTRAITS[p.id] && (
+            <a className="photo-credit" href={PORTRAITS[p.id].source} target="_blank" rel="noreferrer">
+              사진: {PORTRAITS[p.id].author} · {PORTRAITS[p.id].license} ↗
+            </a>
+          )}
         </div>
       </div>
 

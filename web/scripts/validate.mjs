@@ -1,11 +1,12 @@
 // 데이터 무결성 검사 — `npm run validate` (빌드 전에 자동 실행)
 // 숫자를 손으로 옮겨 적는 사이트라서, 합계·날짜·출처가 어긋나면 빌드를 막는다.
-import { readFileSync } from 'node:fs'
+import { readFileSync, existsSync } from 'node:fs'
 
 const load = (f) => JSON.parse(readFileSync(new URL(`../src/data/${f}`, import.meta.url), 'utf8'))
 const presidents = load('presidents.json')
 const approval = load('approval.json')
 const elections = load('elections.json')
+const portraits = load('portraits.json')
 
 const errors = []
 const fail = (msg) => errors.push(msg)
@@ -66,6 +67,17 @@ for (const e of elections.presidential) {
   if (sum > 100.01) fail(`제${e.n}대 대선: 득표율 합 ${sum}`)
   const sorted = [...e.candidates].sort((a, b) => b.votes - a.votes)
   if (sorted[0] !== e.candidates[0]) fail(`제${e.n}대 대선: 첫 후보가 1위가 아님`)
+}
+
+// 5) 대통령 사진 — 모든 대통령에 파일·저작자·라이선스·원본 링크
+for (const p of presidents.presidents) {
+  const x = portraits.portraits.find((x) => x.id === p.id)
+  if (!x) {
+    fail(`${p.name}: 사진 정보 없음`)
+    continue
+  }
+  for (const k of ['file', 'author', 'license', 'licenseUrl', 'source']) if (!x[k]) fail(`${p.name} 사진: ${k} 없음`)
+  if (!existsSync(new URL(`../public/${x.file}`, import.meta.url))) fail(`${p.name} 사진 파일 없음: public/${x.file}`)
 }
 
 if (errors.length) {

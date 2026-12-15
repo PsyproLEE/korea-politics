@@ -3,6 +3,7 @@ import { PRESIDENTS, PRESIDENTIAL, APPROVAL, approvalStats, fmtDate, fmtPct, ter
 import { partyColor } from '../lib/parties.js'
 import EraStrip from '../components/EraStrip.jsx'
 import Sparkline from '../components/Sparkline.jsx'
+import Portrait from '../components/Portrait.jsx'
 
 const KEY_EVENTS = 3
 
@@ -50,10 +51,7 @@ export default function Home() {
           const key = p.events.filter((e) => !e.title.startsWith('(퇴임 후)')).slice(-KEY_EVENTS)
           return (
             <Link key={p.id} to={`/president/${p.id}`} className="pres-card">
-              <div className="pres-order" style={{ '--pc': partyColor(p.party) }}>
-                {p.order}
-                <small>대</small>
-              </div>
+              <Portrait p={p} />
               <div className="pres-main">
                 <h3>
                   {p.name}
