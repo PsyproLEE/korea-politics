@@ -14,17 +14,25 @@ const MENU = [
 
 export default function App() {
   const { pathname } = useLocation()
-  const [theme, setTheme] = useState(
-    () =>
-      localStorage.getItem('theme') ||
-      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'),
-  )
+  const [theme, setTheme] = useState(() => {
+    let saved = null
+    try {
+      saved = localStorage.getItem('theme')
+    } catch {
+      /* 저장소를 막아 둔 브라우저 */
+    }
+    return saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+  })
   useEffect(() => {
     window.scrollTo(0, 0)
   }, [pathname])
   useEffect(() => {
     document.documentElement.dataset.theme = theme
-    localStorage.setItem('theme', theme)
+    try {
+      localStorage.setItem('theme', theme)
+    } catch {
+      /* 무시 */
+    }
   }, [theme])
 
   return (
